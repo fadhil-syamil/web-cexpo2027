@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Campus Expo 2027 — Ikatan Alumni Al-Hikmah Cirebon</title>
+  <meta name="description"
+    content="Informasi resmi Campus Expo 2027 oleh Ikatan Alumni Al-Hikmah Cirebon: jadwal acara, daftar pemateri, kampus yang hadir, dan panduan peserta." />
+  <meta name="theme-color" content="#0E1B2A" />
+  <link rel="icon"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%230E1B2A'/%3E%3Ctext x='32' y='45' font-family='sans-serif' font-size='34' font-weight='bold' fill='%23E0873B' text-anchor='middle'%3E27%3C/text%3E%3C/svg%3E" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body>
+  <a class="skip-link" href="#main">Lewati ke konten utama</a>
+
+  <header class="site-header" id="site-header">
+    <div class="shell site-header__inner">
+      <a class="brand" href="#hero">
+        <span class="brand__mark" id="brand-mark" aria-hidden="true">
+          <img class="brand__logo" id="brand-logo" src="assets/logo-eventhakmah.png" alt="" />
+          <span class="brand__mark-text">27</span>
+        </span>
+        <span class="brand__text">
+          <span class="brand__name">Campus Expo 2027</span>
+          <span class="brand__org">Ikatan Alumni Al-Hikmah Cirebon</span>
+        </span>
+      </a>
+
+      <button class="nav-toggle" id="nav-toggle" type="button" aria-expanded="false"
+        aria-controls="site-nav" aria-label="Buka menu navigasi">
+        <span class="nav-toggle__bar" aria-hidden="true"></span>
+        <span class="nav-toggle__bar" aria-hidden="true"></span>
+      </button>
+
+      <nav class="site-nav" id="site-nav" aria-label="Navigasi utama">
+        <ul class="site-nav__list" id="nav-list"></ul>
+        <div class="site-nav__cta" id="nav-cta"></div>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- Hero -->
+    <section class="hero" id="hero" aria-labelledby="hero-title">
+      <div class="shell hero__grid">
+        <div class="hero__intro">
+          <h1 class="hero__title" id="hero-title">Campus Expo 2027</h1>
+          <p class="hero__kicker" id="hero-kicker"></p>
+          <p class="hero__lead" id="hero-lead"></p>
+          <div class="hero__actions" id="hero-actions"></div>
+          <div class="countdown" id="countdown" hidden></div>
+        </div>
+
+        <div class="hero__aside">
+          <div class="info-panel" id="hero-info" aria-label="Informasi singkat acara"></div>
+          <figure class="media media--hero" id="hero-media">
+            <img id="hero-image" src="assets/hero-utama.jpg" alt="Foto Campus Expo 2027"
+              decoding="async" fetchpriority="high" />
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Tentang -->
+    <section class="section section--about" id="tentang" aria-labelledby="tentang-title">
+      <div class="shell">
+        <header class="section-head">
+          <h2 class="section-title" id="tentang-title">Tentang Campus Expo 2027</h2>
+          <p class="section-lead">Dua hal yang ingin kami bantu kamu pahami.</p>
+        </header>
+        <div class="about__grid">
+          <div class="about__text" id="about-text"></div>
+          <div class="goal-list" id="about-goals"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Rangkaian acara -->
+    <section class="section" id="rangkaian" aria-labelledby="rangkaian-title">
+      <div class="shell">
+        <header class="section-head">
+          <h2 class="section-title" id="rangkaian-title">Rangkaian acara</h2>
+          <p class="section-lead">Bentuk-bentuk kegiatan yang akan mewarnai hari acara.</p>
+        </header>
+        <div id="rangkaian-list"></div>
+      </div>
+    </section>
+
+    <!-- Pemateri -->
+    <section class="section section--tinted" id="pemateri" aria-labelledby="pemateri-title">
+      <div class="shell">
+        <header class="section-head">
+          <h2 class="section-title" id="pemateri-title">Pemateri</h2>
+          <p class="section-lead">Narasumber yang akan berbagi pengalaman dan menjawab pertanyaan peserta.</p>
+        </header>
+        <div id="pemateri-list"></div>
+      </div>
+    </section>
+
+    <!-- Kampus -->
+    <section class="section" id="kampus" aria-labelledby="kampus-title">
+      <div class="shell">
+        <header class="section-head">
+          <h2 class="section-title" id="kampus-title">Kampus yang hadir</h2>
+          <p class="section-lead">Nama kampus dan informasi yang mereka bagikan di lokasi acara.</p>
+        </header>
+        <div id="kampus-list"></div>
+      </div>
+    </section>
+
+    <!-- Rundown & Guide Book -->
+    <section class="section section--tinted" id="panduan" aria-labelledby="panduan-title">
+      <div class="shell">
+        <header class="section-head">
+          <h2 class="section-title" id="panduan-title">Rundown &amp; Guide Book</h2>
+          <p class="section-lead">Dokumen resmi peserta, bisa diunduh sebelum hari acara.</p>
+        </header>
+        <div id="panduan-list"></div>
+      </div>
+    </section>
+
+    <!-- Struktur kepanitiaan -->
+    <section class="section" id="panitia" aria-labelledby="panitia-title">
+      <div class="shell">
+        <header class="section-head">
+          <h2 class="section-title" id="panitia-title">Struktur kepanitiaan</h2>
+          <p class="section-lead">Pembagian tugas dalam tim pelaksana Campus Expo 2027.</p>
+        </header>
+        <div class="committee" id="panitia-list"></div>
+      </div>
+    </section>
+
+    <!-- CTA pendaftaran -->
+    <section class="section section--cta" id="daftar" aria-labelledby="daftar-title">
+      <div class="shell cta">
+        <div class="cta__text">
+          <h2 class="section-title" id="daftar-title">Pendaftaran peserta</h2>
+          <p class="cta__lead" id="daftar-lead"></p>
+        </div>
+        <div class="cta__action" id="daftar-action"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell site-footer__grid">
+      <div class="site-footer__brand">
+        <p class="site-footer__name" id="footer-name"></p>
+        <p class="site-footer__desc" id="footer-desc"></p>
+      </div>
+      <div class="site-footer__contact" id="footer-contact"></div>
+      <div class="site-footer__links" id="footer-links"></div>
+    </div>
+    <div class="shell site-footer__bottom">
+      <p id="footer-copy"></p>
+    </div>
+  </footer>
+
+  <script src="js/config.js"></script>
+  <script src="js/main.js"></script>
+</body>
+
+</html>

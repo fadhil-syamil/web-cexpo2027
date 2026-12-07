@@ -1,0 +1,14 @@
+# Referensi website 2026 (tidak perlu di repo)
+referensi/
+
+# Setelan agent Claude Code (lokal)
+.claude/
+
+# File sistem
+.DS_Store
+Thumbs.db
+
+# Catatan lokal
+*.local
+
+_shot/
