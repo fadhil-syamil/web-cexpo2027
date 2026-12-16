@@ -113,3 +113,14 @@ const revealObserver = new IntersectionObserver(
 document
   .querySelectorAll(".reveal-item")
   .forEach((el) => revealObserver.observe(el));
+
+const navbarPill = document.getElementById("navbar-pill");
+if (navbarPill) {
+  window.addEventListener("scroll", () => {
+    if (window.scrollY > 40) {
+      navbarPill.classList.add("navbar-liquid");
+    } else {
+      navbarPill.classList.remove("navbar-liquid");
+    }
+  }, { passive: true });
+}
