@@ -182,9 +182,8 @@ window.CEXPO_CONFIG = {
       group: "Pimpinan",
       note: "Penanggung jawab arah acara dan keputusan akhir.",
       members: [
-        { role: "Ketua Pelaksana", name: "Nama menyusul" },
-        { role: "Wakil Ketua (PJ Divisi Acara & Relasi)", name: "Nama menyusul" },
-        { role: "Wakil Ketua (PJ Divisi Logsum & Kreatif)", name: "Nama menyusul" },
+        { role: "Ketua Pelaksana", name: "Arykha" },
+        { role: "Wakil Ketua ", name: "Rifqi Aditya Nugraha" },
       ],
     },
     {
@@ -214,13 +213,17 @@ window.CEXPO_CONFIG = {
       ],
     },
     {
-      group: "Divisi Kreatif",
+      group: "Divisi Media Branding",
       note: "Identitas visual, materi promosi, dan dokumentasi acara.",
       members: [
-        { role: "Kepala Divisi", name: "Nama menyusul" },
-        { role: "SekBen Divisi", name: "Nama menyusul" },
-        { role: "Kasubdiv Desain Grafis", name: "Nama menyusul" },
-        { role: "Kasubdiv Multimedia", name: "Nama menyusul" },
+        { role: "Kepala Divisi", name: "Muhammad Fadhil As-syamil" },
+        { role: "SekBen Divisi", name: "Shofia Aziza Iman" },
+        { role: "Staff Divisi", name: "Ahmad Nezar Royan" },
+        { role: "Staff Divisi", name: "Hawa Rahmania Azzura" },
+        { role: "Staff Divisi", name: "Saffanah Amaturrahman" },
+        { role: "Staff Divisi", name: "Sofia Salwa Nur Afifah" },
+        { role: "Staff Divisi", name: "Syifa Adzkia Nur Roidah" },
+        { role: "Staff Divisi", name: "Aisyah Hurun'in" },
       ],
     },
     {
